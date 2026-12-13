@@ -41,4 +41,4 @@ The limits of the method (water under trees and between buildings, 12-day revisi
 Interactive maps (folium) are not displayed on GitHub; all figures used in the report are also saved as still images in the notebook.
 
 ## Use of AI
-AI tools (Claude; ChatGPT and Gemini for cross-checking) were used for code, explanations and text. The full declaration, including how the output was checked, is at the top of the notebook.
+AI tools (Claude; ChatGPT (for cross-checking))were used for code, explanations and text. The full declaration, including how the output was checked, is at the top of the notebook.
